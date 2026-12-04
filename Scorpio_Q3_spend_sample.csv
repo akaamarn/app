@@ -1,0 +1,16 @@
+invoice_id,date,supplier,category,plant,amount,currency
+INV-1001,2026-07-03,Acme Packaging,Packaging,Texas,12400,USD
+INV-1002,2026-07-08,Delta Steel Co,Raw material,Ohio,48200,USD
+INV-1003,2026-07-15,ACME Packaging Inc.,Packaging,Ohio,9800,USD
+INV-1004,2026-07-21,Swift Freight,Logistics,Texas,7600,USD
+INV-1005,2026-07-29,Delta Steel Co,Raw material,Texas,51900,USD
+INV-1006,2026-08-04,Pune Castings Pvt Ltd,Castings,Ohio,1850000,INR
+INV-1007,2026-08-11,Swift Freight,Logistics,Ohio,8100,USD
+INV-1007,2026-08-11,Swift Freight,Logistics,Ohio,8100,USD
+INV-1008,2026-08-19,Acme Packaging,Packaging,Texas,13100,USD
+INV-1009,2026-08-26,Delta Steel Co,Raw material,Ohio,496000,USD
+INV-1010,2026-09-02,Northline Electricals,MRO,Texas,3200,USD
+INV-1011,2026-09-09,Acme Packaging,Packaging,Ohio,12900,USD
+INV-1012,2026-09-16,Swift Freight,Logistics,Texas,-1500,USD
+INV-1013,2026-09-23,Delta Steel Co,Raw material,Texas,50400,USD
+INV-1014,2026-09-30,Northline Electricals,MRO,Ohio,2900,USD
